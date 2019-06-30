@@ -6,4 +6,4 @@
 
 _el siguiente Link lo pegan en terminal_
 
-`[www.haptikastudio.com](www.haptikastudio.com) `
+[www.haptikastudio.com](www.haptikastudio.com)
