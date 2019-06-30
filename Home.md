@@ -2,4 +2,4 @@
 
 Bienvenidos al gitgit wiki!
 
-### Instalacion
+### [Instalacion](https://github.com/haptikastudio/gitgit/wiki/Instalación)
